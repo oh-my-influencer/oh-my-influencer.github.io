@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-22T20:54:33.267875+00:00",
-  "count": 697,
+  "generated_at": "2026-11-29T21:59:42.471103+00:00",
+  "count": 705,
   "influencers": [
     {
       "id": "tt_a.bite",
@@ -1221,6 +1221,27 @@
       "last_updated": "2026-04-05"
     },
     {
+      "id": "tt_lw9om",
+      "platform": "tiktok",
+      "handle": "lw9om",
+      "name": "˗ˏˋ あやかちゃんˎˊ˗",
+      "profile_url": "https://www.tiktok.com/@lw9om",
+      "profile_image": "data/images/tt_lw9om.jpg",
+      "followers": 351000,
+      "following": 111,
+      "total_likes": 12600000,
+      "video_count": 237,
+      "engagement_rate": null,
+      "country": "JP",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "macro",
+      "last_updated": "2026-11-29"
+    },
+    {
       "id": "tt_ftb_2",
       "platform": "tiktok",
       "handle": "ftb_2",
@@ -1786,6 +1807,27 @@
       ],
       "tier": "macro",
       "last_updated": "2026-03-21"
+    },
+    {
+      "id": "tt_mtn.star",
+      "platform": "tiktok",
+      "handle": "mtn.star",
+      "name": "MTN STAR",
+      "profile_url": "https://www.tiktok.com/@mtn.star",
+      "profile_image": "data/images/tt_mtn.star.jpg",
+      "followers": 172000,
+      "following": 6,
+      "total_likes": 13300000,
+      "video_count": 2109,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": true,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "macro",
+      "last_updated": "2026-11-29"
     },
     {
       "id": "tt_xiuming_7",
@@ -2689,6 +2731,27 @@
       ],
       "tier": "mid",
       "last_updated": "2026-04-22"
+    },
+    {
+      "id": "tt_daisy_aob",
+      "platform": "tiktok",
+      "handle": "daisy_aob",
+      "name": "혼자 잘노는 사람",
+      "profile_url": "https://www.tiktok.com/@daisy_aob",
+      "profile_image": "data/images/tt_daisy_aob.jpg",
+      "followers": 79800,
+      "following": 223,
+      "total_likes": 5400000,
+      "video_count": 262,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "mid",
+      "last_updated": "2026-11-29"
     },
     {
       "id": "tt_gumeeee_",
@@ -4306,6 +4369,27 @@
       ],
       "tier": "micro",
       "last_updated": "2026-03-21"
+    },
+    {
+      "id": "tt_worldstory_12",
+      "platform": "tiktok",
+      "handle": "worldstory_12",
+      "name": "뭐든소개",
+      "profile_url": "https://www.tiktok.com/@worldstory_12",
+      "profile_image": "data/images/tt_worldstory_12.jpg",
+      "followers": 30900,
+      "following": 0,
+      "total_likes": 931600,
+      "video_count": 114,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "micro",
+      "last_updated": "2026-11-29"
     },
     {
       "id": "tt_livehealthy64",
@@ -6492,6 +6576,27 @@
       "country": "KR"
     },
     {
+      "id": "tt_j.vvnl",
+      "platform": "tiktok",
+      "handle": "j.vvnl",
+      "name": "j.vvnl",
+      "profile_url": "https://www.tiktok.com/@j.vvnl",
+      "profile_image": "data/images/tt_j.vvnl.jpg",
+      "followers": 12500,
+      "following": 2,
+      "total_likes": 128800,
+      "video_count": 17,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "micro",
+      "last_updated": "2026-11-29"
+    },
+    {
       "id": "tt_ilovejp247",
       "platform": "tiktok",
       "handle": "ilovejp247",
@@ -7960,6 +8065,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-08-16"
+    },
+    {
+      "id": "tt_me_sonyeo",
+      "platform": "tiktok",
+      "handle": "me_sonyeo",
+      "name": "미소녀",
+      "profile_url": "https://www.tiktok.com/@me_sonyeo",
+      "profile_image": "data/images/tt_me_sonyeo.jpg",
+      "followers": 7430,
+      "following": 0,
+      "total_likes": 577500,
+      "video_count": 228,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-11-29"
     },
     {
       "id": "tt_heble_hehe",
@@ -12897,6 +13023,27 @@
       "last_updated": "2026-11-08"
     },
     {
+      "id": "tt_storeisfull",
+      "platform": "tiktok",
+      "handle": "storeisfull",
+      "name": "풀소유",
+      "profile_url": "https://www.tiktok.com/@storeisfull",
+      "profile_image": "data/images/tt_storeisfull.jpg",
+      "followers": 1521,
+      "following": 0,
+      "total_likes": 93200,
+      "video_count": 89,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-11-29"
+    },
+    {
       "id": "tt_raina_ii05",
       "platform": "tiktok",
       "handle": "raina_ii05",
@@ -13525,6 +13672,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-10-18"
+    },
+    {
+      "id": "tt_comisa___",
+      "platform": "tiktok",
+      "handle": "comisa___",
+      "name": "미사",
+      "profile_url": "https://www.tiktok.com/@comisa___",
+      "profile_image": "data/images/tt_comisa___.jpg",
+      "followers": 1208,
+      "following": 1,
+      "total_likes": 128900,
+      "video_count": 67,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-11-29"
     },
     {
       "id": "tt__xurzna",

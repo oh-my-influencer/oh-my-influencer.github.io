@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:59:42.471103+00:00",
-  "count": 705,
+  "generated_at": "2026-12-06T22:12:19.790399+00:00",
+  "count": 717,
   "influencers": [
     {
       "id": "tt_a.bite",
@@ -1324,6 +1324,27 @@
       ],
       "tier": "macro",
       "last_updated": "2026-09-06"
+    },
+    {
+      "id": "tt_nayeon0721",
+      "platform": "tiktok",
+      "handle": "nayeon0721",
+      "name": "☁️나연☁️",
+      "profile_url": "https://www.tiktok.com/@nayeon0721",
+      "profile_image": "data/images/tt_nayeon0721.jpg",
+      "followers": 268400,
+      "following": 82,
+      "total_likes": 19900000,
+      "video_count": 1212,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "macro",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_27chamm",
@@ -3739,6 +3760,27 @@
       ],
       "tier": "micro",
       "last_updated": "2026-08-02"
+    },
+    {
+      "id": "tt_jaeyun_j",
+      "platform": "tiktok",
+      "handle": "jaeyun_j",
+      "name": "🥇연예인1호뷰티전문가 정재윤",
+      "profile_url": "https://www.tiktok.com/@jaeyun_j",
+      "profile_image": "data/images/tt_jaeyun_j.jpg",
+      "followers": 41700,
+      "following": 65,
+      "total_likes": 385400,
+      "video_count": 505,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "micro",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_roooza._0",
@@ -7143,6 +7185,27 @@
       "last_updated": "2026-07-05"
     },
     {
+      "id": "tt_kimtaeri_love_",
+      "platform": "tiktok",
+      "handle": "kimtaeri_love_",
+      "name": "썬태리♡",
+      "profile_url": "https://www.tiktok.com/@kimtaeri_love_",
+      "profile_image": "data/images/tt_kimtaeri_love_.jpg",
+      "followers": 10100,
+      "following": 17,
+      "total_likes": 376900,
+      "video_count": 695,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "micro",
+      "last_updated": "2026-12-06"
+    },
+    {
       "id": "tt_sakion39",
       "platform": "tiktok",
       "handle": "sakion39",
@@ -9348,6 +9411,27 @@
       "last_updated": "2026-04-26"
     },
     {
+      "id": "tt_im_shinjihun",
+      "platform": "tiktok",
+      "handle": "im_shinjihun",
+      "name": "신지훈의뷰티비",
+      "profile_url": "https://www.tiktok.com/@im_shinjihun",
+      "profile_image": "data/images/tt_im_shinjihun.jpg",
+      "followers": 5005,
+      "following": 9,
+      "total_likes": 31800,
+      "video_count": 144,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
+    },
+    {
       "id": "tt_betterpick4u",
       "platform": "tiktok",
       "handle": "betterpick4u",
@@ -9598,6 +9682,27 @@
       "tier": "nano",
       "last_updated": "2026-02-23",
       "country": "KR"
+    },
+    {
+      "id": "tt_life.picktem",
+      "platform": "tiktok",
+      "handle": "life.picktem",
+      "name": "제품구입바로가기 여기 클릭",
+      "profile_url": "https://www.tiktok.com/@life.picktem",
+      "profile_image": "data/images/tt_life.picktem.jpg",
+      "followers": 4603,
+      "following": 65,
+      "total_likes": 26300,
+      "video_count": 208,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_ode.doctor",
@@ -11406,6 +11511,27 @@
       "last_updated": "2026-11-22"
     },
     {
+      "id": "tt_kaila_life0820",
+      "platform": "tiktok",
+      "handle": "kaila_life0820",
+      "name": "kaila｜カイラの日記帳",
+      "profile_url": "https://www.tiktok.com/@kaila_life0820",
+      "profile_image": "data/images/tt_kaila_life0820.jpg",
+      "followers": 2366,
+      "following": 1,
+      "total_likes": 183000,
+      "video_count": 86,
+      "engagement_rate": null,
+      "country": "JP",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
+    },
+    {
       "id": "tt_priciel_skin",
       "platform": "tiktok",
       "handle": "priciel_skin",
@@ -11467,6 +11593,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-04-26"
+    },
+    {
+      "id": "tt_jipyo.zip",
+      "platform": "tiktok",
+      "handle": "jipyo.zip",
+      "name": "피부집요녀",
+      "profile_url": "https://www.tiktok.com/@jipyo.zip",
+      "profile_image": "data/images/tt_jipyo.zip.jpg",
+      "followers": 2311,
+      "following": 4,
+      "total_likes": 39600,
+      "video_count": 63,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_kiikii_fit",
@@ -11887,6 +12034,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-03-21"
+    },
+    {
+      "id": "tt_h.iiz_",
+      "platform": "tiktok",
+      "handle": "h.iiz_",
+      "name": "🎀김히즈🎀",
+      "profile_url": "https://www.tiktok.com/@h.iiz_",
+      "profile_image": "data/images/tt_h.iiz_.jpg",
+      "followers": 2000,
+      "following": 79,
+      "total_likes": 212000,
+      "video_count": 284,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_consumehaeggu",
@@ -12330,6 +12498,27 @@
       "last_updated": "2026-06-21"
     },
     {
+      "id": "tt_mins_makeup.kr",
+      "platform": "tiktok",
+      "handle": "mins_makeup.kr",
+      "name": "민스메이크업",
+      "profile_url": "https://www.tiktok.com/@mins_makeup.kr",
+      "profile_image": "data/images/tt_mins_makeup.kr.jpg",
+      "followers": 1767,
+      "following": 30,
+      "total_likes": 60400,
+      "video_count": 74,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
+    },
+    {
       "id": "tt___6xzin",
       "platform": "tiktok",
       "handle": "__6xzin",
@@ -12750,6 +12939,27 @@
       "last_updated": "2026-04-05"
     },
     {
+      "id": "tt_living_queenbee",
+      "platform": "tiktok",
+      "handle": "living_queenbee",
+      "name": "뀨뀨꿀템",
+      "profile_url": "https://www.tiktok.com/@living_queenbee",
+      "profile_image": "data/images/tt_living_queenbee.jpg",
+      "followers": 1644,
+      "following": 186,
+      "total_likes": 7107,
+      "video_count": 335,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
+    },
+    {
       "id": "tt_k_beauty_isee",
       "platform": "tiktok",
       "handle": "k_beauty_isee",
@@ -12979,6 +13189,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-11-08"
+    },
+    {
+      "id": "tt_axxza_i",
+      "platform": "tiktok",
+      "handle": "axxza_i",
+      "name": "のあ",
+      "profile_url": "https://www.tiktok.com/@axxza_i",
+      "profile_image": "data/images/tt_axxza_i.jpg",
+      "followers": 1541,
+      "following": 115,
+      "total_likes": 56000,
+      "video_count": 28,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_sanayaksa",
@@ -14113,6 +14344,27 @@
       ],
       "tier": "nano",
       "last_updated": "2026-09-20"
+    },
+    {
+      "id": "tt_x.ybin_",
+      "platform": "tiktok",
+      "handle": "x.ybin_",
+      "name": "립빈",
+      "profile_url": "https://www.tiktok.com/@x.ybin_",
+      "profile_image": "data/images/tt_x.ybin_.jpg",
+      "followers": 1124,
+      "following": 23,
+      "total_likes": 33500,
+      "video_count": 70,
+      "engagement_rate": null,
+      "country": "KR",
+      "is_verified": false,
+      "category": [
+        "skincare",
+        "beauty"
+      ],
+      "tier": "nano",
+      "last_updated": "2026-12-06"
     },
     {
       "id": "tt_ggultem_mate",
